@@ -29,7 +29,7 @@ namespace GetlinkFshare.Controllers
             string? role = null;
 
             // --- ADMIN hard-code ---
-            if (loginRequest.Username == "admin" && loginRequest.Password == "admingetlinkfsharevoz@!")
+            if (loginRequest.Username == "admin" && loginRequest.Password == "adminpassword")
             {
                 role = "Admin";
             }
